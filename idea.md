@@ -1,0 +1,1 @@
+usetu dakenohouga omosirokunai?
