@@ -1,4 +1,5 @@
-Host Sends
+- Host Sends  
+<pre>
   {
     "food":[
       {"x": _float_, "y": _float_},
@@ -7,8 +8,9 @@ Host Sends
       {"x": _float_, "y": _float_}
     ]
   }
-
-Guest Sends
+</pre>
+- Guest Sends  
+<pre>
   {"x": _float_,
    "y": _float_,
    "vx": _float_,
@@ -18,4 +20,4 @@ Guest Sends
    "sz": _float_,
    "rt": _float_
   }
-     
+</pre>
