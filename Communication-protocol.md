@@ -17,3 +17,4 @@
    "sz": _float_ ,  
    "rt": _float_  
   }  
+-- vx, vy is not necessary just to draw
