@@ -1,5 +1,9 @@
 - Host Sends  
-  {  
+  {
+    "current": _int_,
+    "total": _int_,
+    "tlimit": _int_,
+    "grubed": _int_,
     "food":[  
       {"x": _float_, "y": _float_},  
       {"x": _float_, "y": _float_},  
