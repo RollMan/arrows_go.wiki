@@ -1,9 +1,9 @@
 usetu dakenohouga omosirokunai?  
   
-total: hostが置くべきfoodsの合計数
-current: hostがすでに置いたfoodsの合計数
-tlimit: 前のfoodが消えて次のfoodが出現するまでの残り時間
-grabbed: スコア(取ったfoodの数)
-
-todo:
+- total: hostが置くべきfoodsの合計数
+- current: hostがすでに置いたfoodsの合計数
+- tlimit: 前のfoodが消えて次のfoodが出現するまでの残り時間
+- grabbed: スコア(取ったfoodの数)
+  
+### todo
 画面遷移のステートマシンを別のクラスに分けたい
