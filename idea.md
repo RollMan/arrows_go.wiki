@@ -26,3 +26,13 @@ usetu dakenohouga omosirokunai?
 
 ```
 
+# host 
+- foodを取られたらscore をインクリメント
+- game.ENDの時もJSONおくる
+- game.ENDの時の画面
+- food の出現条件変える
+
+# guest 
+- game.ENDの時の画面
+
+
