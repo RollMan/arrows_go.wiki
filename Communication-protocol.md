@@ -9,7 +9,7 @@
       {"x": _float_, "y": _float_},  
       ...  
       {"x": _float_, "y": _float_}  
-    ]
+    ]  
     "start": _int_ ,  
   }  
 - Guest Sends  
