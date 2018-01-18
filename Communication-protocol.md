@@ -10,7 +10,7 @@
       ...  
       {"x": _float_, "y": _float_}  
     ]
-    "start": _int_ ,
+    "start": _int_ ,  
   }  
 - Guest Sends  
   {"x": _float_ ,  
